@@ -1,3 +1,15 @@
+# Aviso: repositorio no canónico
+
+El proyecto canónico es **[matriz-el-prat](https://github.com/canelonemf-byte/matriz-el-prat)**.
+
+Este repositorio se mantiene como copia histórica. Para el código, la documentación y las novedades, use:
+
+https://github.com/canelonemf-byte/matriz-el-prat
+
+No se ha archivado ni renombrado este repositorio.
+
+---
+
 # proyecto-matriz-el-prat
 
 Proyecto Matriz El Prat — propuesta ciudadana independiente (Streamlit v1.7.2)
